@@ -25,6 +25,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+I'm a master's student in Computer Science at Stanford, advised by Professor [Amin Saberi](https://stanford.edu/~saberi/) in the [Language Data and Reasoning Lab](https://ldr.stanford.edu/). My current work focuses on efficient latent communication between LLMs, among other projects.
+
 While I was an undergraduate at UCLA, I conducted research at the [StarAI Lab](https://starai.cs.ucla.edu/) ([Prof. Guy Van den Broeck](https://web.cs.ucla.edu/~guyvdb/)) and [MINT Group](https://aditya-grover.github.io/group/members) ([Prof. Aditya Grover](https://aditya-grover.github.io/)), with a focus on more efficient inference algorithms, particularly in LLM caching. Earlier, I worked with [Prof. Katsushi Arisaka](https://www.elegantmind.org/introduction.html), helping develop software for a robotic dissection system.
 
 Between research projects, I've also interned at Ramp and Amazon. At Ramp, I built re-evaluations for accounting transaction categorization and adapted KV Cache Compression for state-of-the-art models. At Amazon, I built a debugger for ML models to improve traceability across recommendations.
